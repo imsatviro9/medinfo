@@ -1,0 +1,272 @@
+[
+  {
+    "brand": "Rosave 5",
+    "generic": "Rosuvastatin",
+    "activeIngredients": ["Rosuvastatin"],
+    "strength": "5 mg",
+    "category": "HMG-CoA Reductase Inhibitor (Statin)",
+    "manufacturer": "Eris Lifesciences Ltd",
+    "packSize": "10 Tablets",
+    "uses": "Used to lower elevated LDL cholesterol and triglycerides and raise HDL cholesterol in patients with hyperlipidemia, and to reduce cardiovascular risk.",
+    "dosage": "Typically taken once daily with or without food, as prescribed by a physician (common starting dose 5 mg to 10 mg once daily).",
+    "sideEffects": "Common side effects may include headache, muscle aches (myalgia), nausea, abdominal pain, and weakness.",
+    "warnings": "Seek medical attention promptly for unexplained muscle pain, tenderness, or weakness (risk of myopathy/rhabdomyolysis). Monitor liver enzymes as advised.",
+    "contraindications": "Active liver disease, unexplained persistent elevations in serum transaminases, pregnancy, and breastfeeding.",
+    "drugInteractions": "Cyclosporine, gemfibrozil, certain protease inhibitors, warfarin, and niacin may increase exposure or bleeding risk.",
+    "pregnancyBreastfeeding": "Contraindicated during pregnancy and breastfeeding due to potential fetal harm from inhibition of cholesterol synthesis.",
+    "storage": "Store below 30°C in a dry place, protected from light and moisture."
+  },
+  {
+    "brand": "Rozavel 5",
+    "generic": "Rosuvastatin",
+    "activeIngredients": ["Rosuvastatin"],
+    "strength": "5 mg",
+    "category": "HMG-CoA Reductase Inhibitor (Statin)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd"
+  },
+  {
+    "brand": "Rosuvas 5",
+    "generic": "Rosuvastatin",
+    "activeIngredients": ["Rosuvastatin"],
+    "strength": "5 mg",
+    "category": "HMG-CoA Reductase Inhibitor (Statin)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd"
+  },
+  {
+    "brand": "Crestor",
+    "generic": "Rosuvastatin",
+    "activeIngredients": ["Rosuvastatin"],
+    "strength": "5 mg, 10 mg, 20 mg",
+    "category": "HMG-CoA Reductase Inhibitor (Statin)",
+    "manufacturer": "AstraZeneca"
+  },
+  {
+    "brand": "Dolo 650",
+    "generic": "Paracetamol",
+    "activeIngredients": ["Paracetamol (Acetaminophen)"],
+    "strength": "650 mg",
+    "category": "Analgesic & Antipyretic",
+    "manufacturer": "Micro Labs Ltd",
+    "packSize": "15 Tablets",
+    "uses": "Used for temporary relief of fever and mild to moderate pain including headache, body ache, toothache, joint pain, and post-vaccination fever.",
+    "dosage": "Adults: Commonly 1 tablet (650 mg) every 6 to 8 hours as needed, not exceeding 4000 mg of paracetamol in 24 hours unless directed by a doctor.",
+    "sideEffects": "Generally well tolerated at recommended doses; rare side effects include skin rash, allergic reactions, or nausea.",
+    "warnings": "Overdose can cause severe liver damage. Do not combine with other paracetamol/acetaminophen-containing products; use caution with liver disease or alcohol consumption.",
+    "contraindications": "Known hypersensitivity to paracetamol or severe hepatic impairment.",
+    "drugInteractions": "Chronic warfarin use may enhance anticoagulant effect; alcohol and enzyme-inducing drugs (e.g., carbamazepine, isoniazid) increase hepatotoxicity risk.",
+    "pregnancyBreastfeeding": "Generally considered compatible when used at the lowest effective dose for the shortest duration; consult a healthcare professional before use.",
+    "storage": "Store below 30°C in a dry place away from direct sunlight."
+  },
+  {
+    "brand": "Crocin 650",
+    "generic": "Paracetamol",
+    "activeIngredients": ["Paracetamol (Acetaminophen)"],
+    "strength": "650 mg",
+    "category": "Analgesic & Antipyretic",
+    "manufacturer": "Haleon (formerly GlaxoSmithKline Consumer Healthcare)"
+  },
+  {
+    "brand": "Calpol 650",
+    "generic": "Paracetamol",
+    "activeIngredients": ["Paracetamol (Acetaminophen)"],
+    "strength": "650 mg",
+    "category": "Analgesic & Antipyretic",
+    "manufacturer": "GlaxoSmithKline Pharmaceuticals Ltd"
+  },
+  {
+    "brand": "Pacimol 650",
+    "generic": "Paracetamol",
+    "activeIngredients": ["Paracetamol (Acetaminophen)"],
+    "strength": "650 mg",
+    "category": "Analgesic & Antipyretic",
+    "manufacturer": "Ipca Laboratories Ltd"
+  },
+  {
+    "brand": "Pan 40",
+    "generic": "Pantoprazole",
+    "activeIngredients": ["Pantoprazole Sodium"],
+    "strength": "40 mg",
+    "category": "Proton Pump Inhibitor (PPI)",
+    "manufacturer": "Alkem Laboratories Ltd",
+    "packSize": "15 Tablets",
+    "uses": "Used to treat gastroesophageal reflux disease (GERD), erosive esophagitis, peptic ulcers, heartburn, and Zollinger-Ellison syndrome by reducing stomach acid.",
+    "dosage": "Typically 40 mg once daily taken whole (do not crush or chew) about 30 to 60 minutes before a meal, as prescribed.",
+    "sideEffects": "May cause headache, diarrhea, nausea, abdominal pain, flatulence, or dizziness. Long-term use may be linked to low magnesium or vitamin B12.",
+    "warnings": "Evaluate for gastric malignancy if alarm symptoms occur. Long-term PPI therapy may increase risk of Clostridioides difficile diarrhea, bone fractures, and hypomagnesemia.",
+    "contraindications": "Hypersensitivity to pantoprazole or other substituted benzimidazoles; coadministration with rilpivirine-containing products.",
+    "drugInteractions": "May reduce absorption of ketoconazole, atazanavir, rilpivirine, and iron salts; monitor INR with warfarin and methotrexate levels at high doses.",
+    "pregnancyBreastfeeding": "Use during pregnancy or breastfeeding only if clearly needed and advised by a physician.",
+    "storage": "Store below 25°C to 30°C in original blister pack, protected from moisture."
+  },
+  {
+    "brand": "Pantocid 40",
+    "generic": "Pantoprazole",
+    "activeIngredients": ["Pantoprazole Sodium"],
+    "strength": "40 mg",
+    "category": "Proton Pump Inhibitor (PPI)",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd"
+  },
+  {
+    "brand": "Pantop 40",
+    "generic": "Pantoprazole",
+    "activeIngredients": ["Pantoprazole Sodium"],
+    "strength": "40 mg",
+    "category": "Proton Pump Inhibitor (PPI)",
+    "manufacturer": "Aristo Pharmaceuticals Pvt Ltd"
+  },
+  {
+    "brand": "Glycomet 500",
+    "generic": "Metformin",
+    "activeIngredients": ["Metformin Hydrochloride"],
+    "strength": "500 mg",
+    "category": "Biguanide Antidiabetic",
+    "manufacturer": "USV Pvt Ltd",
+    "packSize": "20 Tablets",
+    "uses": "First-line oral medication used alongside diet and exercise to improve glycemic control in adults and children with type 2 diabetes mellitus.",
+    "dosage": "Usually started at 500 mg once or twice daily with meals to minimize gastrointestinal side effects, titrated according to blood glucose response.",
+    "sideEffects": "Nausea, diarrhea, stomach upset, metallic taste, and reduced vitamin B12 levels with prolonged therapy.",
+    "warnings": "Rare risk of lactic acidosis, especially in severe renal impairment, dehydration, excessive alcohol intake, or hypoxic states. Temporarily hold before iodinated contrast procedures if advised.",
+    "contraindications": "Severe renal impairment (eGFR < 30 mL/min/1.73 m²), acute or chronic metabolic acidosis, or diabetic ketoacidosis.",
+    "drugInteractions": "Cationic drugs eliminated by renal tubular secretion (e.g., cimetidine, dolutegravir), carbonic anhydrase inhibitors, and alcohol.",
+    "pregnancyBreastfeeding": "Consult a physician; insulin is often preferred in pregnancy, though metformin may be used in selected cases.",
+    "storage": "Store below 30°C in a cool, dry place."
+  },
+  {
+    "brand": "Glucophage",
+    "generic": "Metformin",
+    "activeIngredients": ["Metformin Hydrochloride"],
+    "strength": "500 mg, 850 mg, 1000 mg",
+    "category": "Biguanide Antidiabetic",
+    "manufacturer": "Merck"
+  },
+  {
+    "brand": "Mox 500",
+    "generic": "Amoxicillin",
+    "activeIngredients": ["Amoxicillin Trihydrate"],
+    "strength": "500 mg",
+    "category": "Penicillin Antibiotic",
+    "manufacturer": "Sun Pharmaceutical Industries Ltd",
+    "packSize": "15 Capsules",
+    "uses": "Broad-spectrum penicillin antibiotic used to treat bacterial infections of the ear, nose, throat, respiratory tract, urinary tract, and skin.",
+    "dosage": "Typically 250 mg to 500 mg every 8 hours (or 875 mg every 12 hours) depending on infection severity; complete the full prescribed course.",
+    "sideEffects": "Diarrhea, nausea, vomiting, and skin rash.",
+    "warnings": "Discontinue immediately if signs of severe hypersensitivity or anaphylaxis occur. Prolonged use may lead to C. difficile-associated diarrhea.",
+    "contraindications": "History of serious hypersensitivity reaction to amoxicillin, penicillins, or beta-lactam antibiotics.",
+    "drugInteractions": "Probenecid increases amoxicillin blood levels; allopurinol increases rash incidence; may affect warfarin INR.",
+    "pregnancyBreastfeeding": "Generally regarded as compatible during pregnancy and lactation when clinically indicated; confirm with your doctor.",
+    "storage": "Store below 25°C in a dry place."
+  },
+  {
+    "brand": "Novamox 500",
+    "generic": "Amoxicillin",
+    "activeIngredients": ["Amoxicillin"],
+    "strength": "500 mg",
+    "category": "Penicillin Antibiotic",
+    "manufacturer": "Cipla Ltd"
+  },
+  {
+    "brand": "Cetzine",
+    "generic": "Cetirizine",
+    "activeIngredients": ["Cetirizine Hydrochloride"],
+    "strength": "10 mg",
+    "category": "Second-Generation Antihistamine",
+    "manufacturer": "Dr. Reddy's Laboratories Ltd",
+    "packSize": "10 Tablets",
+    "uses": "Relieves symptoms of allergic rhinitis (sneezing, runny nose, itchy/watery eyes) and chronic idiopathic urticaria (hives).",
+    "dosage": "Adults and children 6 years and older: commonly 5 mg to 10 mg once daily.",
+    "sideEffects": "Mild drowsiness, dry mouth, fatigue, and headache.",
+    "warnings": "Use caution when driving or operating machinery until individual drowsiness response is known; reduce dose in moderate-to-severe renal impairment.",
+    "contraindications": "Known hypersensitivity to cetirizine, hydroxyzine, or levocetirizine.",
+    "drugInteractions": "Alcohol and central nervous system depressants (sedatives, tranquilizers) may increase drowsiness.",
+    "pregnancyBreastfeeding": "Consult a healthcare professional before use during pregnancy or breastfeeding.",
+    "storage": "Store below 30°C in a dry place."
+  },
+  {
+    "brand": "Okacet",
+    "generic": "Cetirizine",
+    "activeIngredients": ["Cetirizine Hydrochloride"],
+    "strength": "10 mg",
+    "category": "Second-Generation Antihistamine",
+    "manufacturer": "Cipla Ltd"
+  },
+  {
+    "brand": "Zyrtec",
+    "generic": "Cetirizine",
+    "activeIngredients": ["Cetirizine Hydrochloride"],
+    "strength": "10 mg",
+    "category": "Second-Generation Antihistamine",
+    "manufacturer": "Johnson & Johnson / Kenvue"
+  },
+  {
+    "brand": "Brufen 400",
+    "generic": "Ibuprofen",
+    "activeIngredients": ["Ibuprofen"],
+    "strength": "400 mg",
+    "category": "Nonsteroidal Anti-Inflammatory Drug (NSAID)",
+    "manufacturer": "Abbott India Ltd",
+    "packSize": "15 Tablets"
+  },
+  {
+    "brand": "Combiflam",
+    "generic": "Ibuprofen + Paracetamol",
+    "activeIngredients": ["Ibuprofen (400 mg)", "Paracetamol (325 mg)"],
+    "strength": "400 mg / 325 mg",
+    "category": "NSAID + Analgesic Combination",
+    "manufacturer": "Sanofi India Ltd",
+    "packSize": "20 Tablets"
+  },
+  {
+    "brand": "Azithral 500",
+    "generic": "Azithromycin",
+    "activeIngredients": ["Azithromycin"],
+    "strength": "500 mg",
+    "category": "Macrolide Antibiotic",
+    "manufacturer": "Alembic Pharmaceuticals Ltd",
+    "packSize": "5 Tablets"
+  },
+  {
+    "brand": "Augmentin 625 Duo",
+    "generic": "Amoxicillin + Clavulanic Acid",
+    "activeIngredients": ["Amoxicillin (500 mg)", "Clavulanic Acid (125 mg)"],
+    "strength": "625 mg",
+    "category": "Penicillin / Beta-Lactamase Inhibitor",
+    "manufacturer": "GlaxoSmithKline Pharmaceuticals Ltd",
+    "packSize": "10 Tablets"
+  },
+  {
+    "brand": "Allegra 120",
+    "generic": "Fexofenadine",
+    "activeIngredients": ["Fexofenadine Hydrochloride"],
+    "strength": "120 mg",
+    "category": "Non-Sedating Antihistamine",
+    "manufacturer": "Sanofi India Ltd",
+    "packSize": "10 Tablets"
+  },
+  {
+    "brand": "Ecosprin 75",
+    "generic": "Aspirin",
+    "activeIngredients": ["Aspirin (Acetylsalicylic Acid)"],
+    "strength": "75 mg",
+    "category": "Antiplatelet / Salicylate",
+    "manufacturer": "USV Pvt Ltd",
+    "packSize": "14 Tablets"
+  },
+  {
+    "brand": "Telma 40",
+    "generic": "Telmisartan",
+    "activeIngredients": ["Telmisartan"],
+    "strength": "40 mg",
+    "category": "Angiotensin II Receptor Blocker (ARB)",
+    "manufacturer": "Glenmark Pharmaceuticals Ltd",
+    "packSize": "15 Tablets"
+  },
+  {
+    "brand": "Atorva 10",
+    "generic": "Atorvastatin",
+    "activeIngredients": ["Atorvastatin"],
+    "strength": "10 mg",
+    "category": "HMG-CoA Reductase Inhibitor (Statin)",
+    "manufacturer": "Zydus Lifesciences Ltd",
+    "packSize": "15 Tablets"
+  }
+]
