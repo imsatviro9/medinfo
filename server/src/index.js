@@ -1,3 +1,6 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import express from 'express';
 import cors from 'cors';
 import rateLimit from 'express-rate-limit';
@@ -9,6 +12,11 @@ import {
 } from './services/indianDatasetService.js';
 import { isGeminiConfigured } from './services/geminiService.js';
 
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const clientDistPath = path.resolve(__dirname, '../../client/dist');
+const clientIndexPath = path.join(clientDistPath, 'index.html');
+
 // Initialize Layer 1 (Indian dataset + Fuse.js index) once at startup
 initIndianDataset();
 
@@ -17,21 +25,37 @@ const geminiReady = isGeminiConfigured({ logWarning: true });
 
 const app = express();
 
-// Enable CORS for the Medinfo frontend
+// Trust Render / reverse proxy headers for accurate rate-limiting
+app.set('trust proxy', 1);
+
+// Enable CORS for local dev origins, configured origins, and same-host single-service requests
 const allowedOrigins = config.clientOrigin
   .split(',')
   .map((o) => o.trim())
   .filter(Boolean);
 
+if (process.env.RENDER_EXTERNAL_URL) {
+  allowedOrigins.push(process.env.RENDER_EXTERNAL_URL.trim());
+}
+
 app.use(
-  cors({
-    origin(origin, callback) {
-      if (!origin || allowedOrigins.includes(origin)) {
-        return callback(null, true);
+  cors((req, callback) => {
+    const origin = req.header('Origin');
+    if (!origin || allowedOrigins.includes(origin)) {
+      return callback(null, { origin: true, methods: ['GET', 'OPTIONS'] });
+    }
+
+    try {
+      const originHost = new URL(origin).host;
+      const requestHost = req.get('host');
+      if (originHost && requestHost && originHost === requestHost) {
+        return callback(null, { origin: true, methods: ['GET', 'OPTIONS'] });
       }
-      return callback(new Error('Not allowed by CORS'));
-    },
-    methods: ['GET'],
+    } catch {
+      // Invalid Origin header; fall through to rejection
+    }
+
+    return callback(new Error('Not allowed by CORS'));
   })
 );
 
@@ -67,6 +91,18 @@ app.use('/api/*', (_req, res) => {
   });
 });
 
+// Serve the built React frontend (client/dist) in single-service production mode
+if (fs.existsSync(clientDistPath)) {
+  app.use(express.static(clientDistPath));
+
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api')) {
+      return next();
+    }
+    return res.sendFile(clientIndexPath);
+  });
+}
+
 app.use((err, _req, res, _next) => {
   const isUpstreamError = Boolean(err.isAxiosError);
   const status =
@@ -86,6 +122,8 @@ app.use((err, _req, res, _next) => {
   res.status(status).json({ error: message });
 });
 
-app.listen(config.port, () => {
-  console.log(`Medinfo backend running on http://localhost:${config.port}`);
+const PORT = Number(process.env.PORT) || config.port || 5000;
+
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Medinfo server listening on http://0.0.0.0:${PORT}`);
 });

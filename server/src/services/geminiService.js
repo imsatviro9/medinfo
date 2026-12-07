@@ -94,9 +94,9 @@ export async function queryGeminiMedicine(medicineName) {
   const ai = new GoogleGenAI({ apiKey: config.geminiApiKey });
   const prompt = `You are a pharmacology reference. For the medicine '${medicineName}', return ONLY valid JSON with keys: brand, generic, activeIngredients, strength, category, uses, dosage, sideEffects, warnings, contraindications, interactions, pregnancy, storage, manufacturer, alternatives (array of brand+generic names available in India and worldwide). If unsure or the medicine does not exist, return {"found": false}. Do not invent data.`;
 
-  const callModel = async () =>
+  const callModel = async (modelName = config.geminiModel) =>
     ai.models.generateContent({
-      model: config.geminiModel,
+      model: modelName,
       contents: prompt,
       config: {
         responseMimeType: 'application/json',
@@ -112,8 +112,20 @@ export async function queryGeminiMedicine(medicineName) {
       status === 429 ||
       String(error?.message || '').includes('429') ||
       String(error?.message || '').toLowerCase().includes('resource_exhausted');
+    const isModelNotFound =
+      status === 404 ||
+      String(error?.message || '').includes('NOT_FOUND');
 
-    if (isRateLimit) {
+    if (isModelNotFound && config.geminiModel !== 'gemini-3.8-flash') {
+      try {
+        response = await callModel('gemini-3.8-flash');
+      } catch (fallbackErr) {
+        console.warn(
+          `[Medinfo Layer 3] Gemini fallback model failed: ${fallbackErr.message}`
+        );
+        return { available: false };
+      }
+    } else if (isRateLimit) {
       await wait(2000);
       try {
         response = await callModel();
